@@ -1,0 +1,11 @@
+﻿HTTP/1.1 200 OK
+Content-Type: text/plain; charset=utf-8
+X-Server-Name: Node.js
+X-Project: Cloudflare-Tunnel
+X-Student: Olesya
+Date: Sat, 28 Mar 2026 17:37:08 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+Ok

@@ -1,0 +1,13 @@
+﻿{
+  "name": "cloudflared-repl",
+  "version": "1.0.0",
+  "description": "Demo app for Replit",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=16"
+  }
+}
